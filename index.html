@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto Price Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg" alt="Bitcoin Logo">
+    <h1>Crypto Tracker</h1>
+</header>
+
+<main>
+    <div class="price-box" id="priceBox"></div>
+
+    <canvas id="cryptoChart"></canvas>
+
+    <div class="converter">
+        <h3>Crypto ⇄ USD ⇄ ZAR Converter</h3>
+        <input type="number" id="cryptoAmount" placeholder="Amount">
+        <select id="cryptoSelect">
+            <option value="bitcoin">Bitcoin (BTC)</option>
+            <option value="ethereum">Ethereum (ETH)</option>
+            <option value="litecoin">Litecoin (LTC)</option>
+        </select>
+        <button onclick="convertCrypto()">Convert</button>
+        <p id="conversionResult"></p>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
